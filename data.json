@@ -1,0 +1,1218 @@
+{
+  "summary": {
+    "total": 78,
+    "passed": 78,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "durationMs": 148719,
+    "date": "2026-12-12T16:22:28.094Z",
+    "passRate": 100
+  },
+  "meta": {
+    "appCommit": "3f909d9a773858f39e76fbbb193cab23009fabbb",
+    "appRef": "improve/search-errors-export",
+    "playwright": "1.64.1",
+    "runId": "48997042135"
+  },
+  "tests": [
+    {
+      "file": "detail-isbn-theme.spec.ts",
+      "title": "search result -> detail page with description, subjects and similar books",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 3035,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "detail-isbn-theme.spec.ts",
+      "title": "ISBN lookup shows the edition details",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 3121,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "detail-isbn-theme.spec.ts",
+      "title": "barcode scan without BarcodeDetector support shows an honest notice",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2716,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "detail-isbn-theme.spec.ts",
+      "title": "author search shows birth date and top book when expanded",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2797,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "detail-isbn-theme.spec.ts",
+      "title": "typing an author name does not show \"not found\" before searching",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2720,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "detail-isbn-theme.spec.ts",
+      "title": "dark mode toggle switches the theme and is remembered after reload",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 5227,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "detail-isbn-theme.spec.ts",
+      "title": "every bottom-nav page loads without a crash",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 3000,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "detail-isbn-theme.spec.ts",
+      "title": "search result -> detail page with description, subjects and similar books",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2938,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "detail-isbn-theme.spec.ts",
+      "title": "ISBN lookup shows the edition details",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 3048,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "detail-isbn-theme.spec.ts",
+      "title": "barcode scan without BarcodeDetector support shows an honest notice",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2872,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "detail-isbn-theme.spec.ts",
+      "title": "author search shows birth date and top book when expanded",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2962,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "detail-isbn-theme.spec.ts",
+      "title": "typing an author name does not show \"not found\" before searching",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2850,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "detail-isbn-theme.spec.ts",
+      "title": "dark mode toggle switches the theme and is remembered after reload",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 5295,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "detail-isbn-theme.spec.ts",
+      "title": "every bottom-nav page loads without a crash",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 3081,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "search server error shows a message and Try again recovers",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2822,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "network failure shows a connection message",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2689,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "a slow search shows a \"responding slowly\" notice and then the results",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 8291,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "failure while loading more keeps the books already shown",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2636,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "book detail error offers Try again instead of an endless spinner",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2638,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "unknown book id says it was not found",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2529,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "going offline shows the offline banner and an offline-specific search error",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2780,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "ISBN: not in catalogue vs lookup failure are different messages",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2825,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "author search: empty result and failure are both explained",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2824,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "search server error shows a message and Try again recovers",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2913,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "network failure shows a connection message",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2822,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "a slow search shows a \"responding slowly\" notice and then the results",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 8419,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "failure while loading more keeps the books already shown",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2748,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "book detail error offers Try again instead of an endless spinner",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2804,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "unknown book id says it was not found",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2575,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "going offline shows the offline banner and an offline-specific search error",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2941,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "ISBN: not in catalogue vs lookup failure are different messages",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 3015,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "author search: empty result and failure are both explained",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2952,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "gallery.spec.ts",
+      "title": "screens",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 7731,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "gallery.spec.ts",
+      "title": "error state",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2851,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "gallery.spec.ts",
+      "title": "screens",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 8181,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "gallery.spec.ts",
+      "title": "error state",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 3188,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "readinglist.spec.ts",
+      "title": "add books from the detail page and see them on My Books with counts",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 5147,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "readinglist.spec.ts",
+      "title": "move a book to another shelf and remove it",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2722,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "readinglist.spec.ts",
+      "title": "the list survives a reload (localStorage)",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 4942,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "readinglist.spec.ts",
+      "title": "export is disabled when the list is empty",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2514,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "readinglist.spec.ts",
+      "title": "export downloads a JSON file with the saved books",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 7422,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "readinglist.spec.ts",
+      "title": "import restores a list in a fresh browser, merge reports what changed",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 7557,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "readinglist.spec.ts",
+      "title": "importing a bad file shows an error and keeps the existing list",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 4989,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "readinglist.spec.ts",
+      "title": "invalid entries inside a valid export are skipped and counted",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2582,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "readinglist.spec.ts",
+      "title": "add books from the detail page and see them on My Books with counts",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 5259,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "readinglist.spec.ts",
+      "title": "move a book to another shelf and remove it",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2844,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "readinglist.spec.ts",
+      "title": "the list survives a reload (localStorage)",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 5100,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "readinglist.spec.ts",
+      "title": "export is disabled when the list is empty",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2592,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "readinglist.spec.ts",
+      "title": "export downloads a JSON file with the saved books",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 7537,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "readinglist.spec.ts",
+      "title": "import restores a list in a fresh browser, merge reports what changed",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 7750,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "readinglist.spec.ts",
+      "title": "importing a bad file shows an error and keeps the existing list",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 5092,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "readinglist.spec.ts",
+      "title": "invalid entries inside a valid export are skipped and counted",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2689,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "home shows the default search with a total count and first page of 30",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2666,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "searching by title shows matching books",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2733,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "a search with no matches shows an empty state, not a blank page",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2781,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "\"Load more\" fetches the next pages until everything is loaded",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2793,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "language filter is sent to the API and applies to the whole result set",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2768,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "earliest-year filter narrows results across pages",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 3485,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "an invalid year is ignored and explained",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 3576,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "typing a year sends one request after typing stops, and keeps focus",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 3828,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "subject filter, combined filters and reset",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2800,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "filters that match nothing show an empty state with a reset button",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 3486,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "\"Newest first\" asks the API for newest and shows newest first",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2689,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "\"Title A-Z\" sorts the loaded books without another API request",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2719,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "a new search clears the filters",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 2873,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "home shows the default search with a total count and first page of 30",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2930,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "searching by title shows matching books",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2970,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "a search with no matches shows an empty state, not a blank page",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2980,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "\"Load more\" fetches the next pages until everything is loaded",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2922,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "language filter is sent to the API and applies to the whole result set",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2903,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "earliest-year filter narrows results across pages",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 3659,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "an invalid year is ignored and explained",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 3741,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "typing a year sends one request after typing stops, and keeps focus",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 3988,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "subject filter, combined filters and reset",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2975,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "filters that match nothing show an empty state with a reset button",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 3647,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "\"Newest first\" asks the API for newest and shows newest first",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2879,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "\"Title A-Z\" sorts the loaded books without another API request",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2881,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "search.spec.ts",
+      "title": "a new search clears the filters",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 2920,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    }
+  ],
+  "byFile": [
+    {
+      "name": "detail-isbn-theme.spec.ts",
+      "passed": 14,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "ms": 45662
+    },
+    {
+      "name": "errors.spec.ts",
+      "passed": 18,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "ms": 61223
+    },
+    {
+      "name": "gallery.spec.ts",
+      "passed": 4,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "ms": 21951
+    },
+    {
+      "name": "readinglist.spec.ts",
+      "passed": 16,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "ms": 76738
+    },
+    {
+      "name": "search.spec.ts",
+      "passed": 26,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "ms": 80592
+    }
+  ],
+  "byProject": [
+    {
+      "name": "desktop",
+      "passed": 39,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "ms": 140304
+    },
+    {
+      "name": "mobile",
+      "passed": 39,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "ms": 145862
+    }
+  ],
+  "slowest": [
+    {
+      "file": "errors.spec.ts",
+      "title": "a slow search shows a \"responding slowly\" notice and then the results",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 8419,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "errors.spec.ts",
+      "title": "a slow search shows a \"responding slowly\" notice and then the results",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 8291,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "gallery.spec.ts",
+      "title": "screens",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 8181,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "readinglist.spec.ts",
+      "title": "import restores a list in a fresh browser, merge reports what changed",
+      "project": "mobile",
+      "status": "passed",
+      "duration": 7750,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    },
+    {
+      "file": "gallery.spec.ts",
+      "title": "screens",
+      "project": "desktop",
+      "status": "passed",
+      "duration": 7731,
+      "retries": 0,
+      "error": "",
+      "shots": []
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-11-12T09:06:41.106Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 152463,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-11-13T08:59:30.293Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 145648,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-11-14T08:27:19.006Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 148181,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-11-15T08:43:55.133Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 143136,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-11-16T08:54:46.612Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 148724,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-11-17T10:00:21.544Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 150851,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-11-18T09:38:37.384Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 152044,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-11-19T09:45:14.640Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 146647,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-11-20T09:32:48.592Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 155446,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-11-21T09:05:02.194Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 148012,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-11-22T09:13:10.980Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 152444,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-11-23T10:09:11.206Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 156495,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-11-24T11:55:15.948Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 153277,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-11-25T10:47:06.110Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 146355,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-11-26T10:20:31.433Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 152408,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-11-27T10:26:09.445Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 153023,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-11-28T09:42:18.181Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 146480,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-11-29T09:45:03.201Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 147085,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-11-30T10:55:36.282Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 151835,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-12-01T18:28:12.321Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 147716,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-12-02T23:42:35.156Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 148679,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-12-04T02:46:52.277Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 146300,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-12-05T10:02:58.073Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 155168,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-12-06T09:45:54.392Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 151730,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-12-07T10:52:40.486Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 148084,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-12-08T12:43:35.511Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 148143,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-12-09T14:05:31.802Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 147161,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-12-10T16:16:24.701Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 153933,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-12-11T17:30:39.317Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 152168,
+      "appCommit": "3f909d9"
+    },
+    {
+      "date": "2026-12-12T16:22:28.094Z",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "flaky": 0,
+      "durationMs": 148719,
+      "appCommit": "3f909d9"
+    }
+  ],
+  "gallery": [
+    {
+      "file": "screens/gallery-desktop-dark-reading-list.png",
+      "label": "desktop dark reading list"
+    },
+    {
+      "file": "screens/gallery-desktop-filtered-search.png",
+      "label": "desktop filtered search"
+    },
+    {
+      "file": "screens/gallery-desktop-reading-list-export-import.png",
+      "label": "desktop reading list export import"
+    },
+    {
+      "file": "screens/gallery-desktop-search-error.png",
+      "label": "desktop search error"
+    },
+    {
+      "file": "screens/gallery-mobile-dark-reading-list.png",
+      "label": "mobile dark reading list"
+    },
+    {
+      "file": "screens/gallery-mobile-filtered-search.png",
+      "label": "mobile filtered search"
+    },
+    {
+      "file": "screens/gallery-mobile-reading-list-export-import.png",
+      "label": "mobile reading list export import"
+    },
+    {
+      "file": "screens/gallery-mobile-search-error.png",
+      "label": "mobile search error"
+    }
+  ]
+}
