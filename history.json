@@ -1,0 +1,74 @@
+[
+  {
+    "date": "2026-10-16T12:53:57.459Z",
+    "total": 78,
+    "passed": 78,
+    "failed": 0,
+    "flaky": 0,
+    "durationMs": 126745,
+    "appCommit": "3e12dee"
+  },
+  {
+    "date": "2026-12-27T08:03:51.452Z",
+    "total": 78,
+    "passed": 78,
+    "failed": 0,
+    "flaky": 0,
+    "durationMs": 151527,
+    "appCommit": "3f909d9"
+  },
+  {
+    "date": "2026-12-28T09:13:00.760Z",
+    "total": 78,
+    "passed": 78,
+    "failed": 0,
+    "flaky": 0,
+    "durationMs": 153267,
+    "appCommit": "3f909d9"
+  },
+  {
+    "date": "2026-12-29T09:00:15.254Z",
+    "total": 78,
+    "passed": 78,
+    "failed": 0,
+    "flaky": 0,
+    "durationMs": 144334,
+    "appCommit": "3f909d9"
+  },
+  {
+    "date": "2026-12-30T08:54:41.956Z",
+    "total": 78,
+    "passed": 78,
+    "failed": 0,
+    "flaky": 0,
+    "durationMs": 145577,
+    "appCommit": "3f909d9"
+  },
+  {
+    "date": "2026-12-31T08:53:29.809Z",
+    "total": 78,
+    "passed": 78,
+    "failed": 0,
+    "flaky": 0,
+    "durationMs": 145574,
+    "appCommit": "3f909d9"
+  },
+  {
+    "date": "2027-01-01T09:12:12.055Z",
+    "total": 78,
+    "passed": 78,
+    "failed": 0,
+    "flaky": 0,
+    "durationMs": 155708,
+    "appCommit": "3f909d9"
+  },
+  {
+    "date": "2027-01-02T08:44:18.384Z",
+    "total": 78,
+    "passed": 78,
+    "failed": 0,
+    "flaky": 0,
+    "durationMs": 147748,
+    "appCommit": "3f909d9"
+  }
+]
